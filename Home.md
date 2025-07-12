@@ -2,6 +2,7 @@
 Sashulin is a messaging flow development tool. The core idea is to encapsulate business logic as components and achieve business flow through connections between components. Sashulin provides powerful basic components such as Java, Socket, database, MQ, etc. It also supports custom components.<br>
 [Sashulin Developer](http://dev.sashulin.com)
 ## Features
+Convert the local API to a public API.<br>
 Visual process orchestration.<br>
 Java programming.<br>
 Rich component library.<br>
